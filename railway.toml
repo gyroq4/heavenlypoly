@@ -1,0 +1,10 @@
+[build]
+builder = "dockerfile"
+
+[deploy]
+restartPolicyType = "always"
+
+# Railway Cron Job - runs every 15 minutes
+[[crons]]
+schedule = "*/15 * * * *"
+command = "python bot.py"
